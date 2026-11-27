@@ -2,6 +2,8 @@
 
 **Secure Post-Quantum-Safe Hospitality Platform That Heals and Scales Itself.**
 
+**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation across OpenID Connect, FAPI 1.0/2.0, CIBA, OpenID4VP and OpenID4VCI (HAIP).
+
 Hotel8 is the hospitality vertical of the Sentin8 platform - an end-to-end hotel management system: from rate shopping and direct booking through front-desk arrival, restaurant meals charged to the room, upsell offers, loyalty points, channel distribution, to the nightly close. All running on one tenant-isolated model with one identity plane and one event stream.
 
 ## Infrastructure independence
