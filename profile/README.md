@@ -60,7 +60,7 @@ match your operational needs.
 | `hotel8-ekiosk` | Self-service lobby: check-in/out with add-on sales and payment, express walk-in booking |
 | `hotel8-epms` | Staff console: reservations, front desk, housekeeping, cashiering, rates, events |
 | `hotel8-epos` | Restaurant & room service terminal app |
-| `hotel8-admin` | Vertical admin console (RFW) |
+| `hotel8-admin` | Vertical admin console (SDUI) |
 
 ## Platform Dependencies
 
