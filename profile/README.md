@@ -70,13 +70,13 @@ Hotel8 depends on these Sentin8 platform services for cross-cutting concerns:
 |---|---|---|
 | **Sentin8:Auth** | Identity, sign-in, consent | hotel8 → Auth (verification + M2M identity) |
 | **Sentin8:BFF** | Client token custody & proxying | hotel8 ← BFF (user tokens proxied to services) |
-| **Sentin8:Bus** | Durable event transport & audit store | hotel8 → Bus (produce + consume domain events) |
+| **Sentin8:Bus** | Durable event transport, outbox relay, consumer groups, DLQ | hotel8 → Bus (produce + consume domain events) |
 | **Sentin8:Flow** | Workflow orchestration (retries, wait states) | hotel8 → Flow (workflow execution) |
 | **Sentin8:Cron** | Scheduled & workflow execution timing | hotel8 → Cron (schedule registration) |
 | **Sentin8:Func** | Tenant-authored executable hooks | hotel8 ← Func (proxy-back handlers for hooks) |
 | **Sentin8:Storage** | Object storage (documents, images) | hotel8 → Storage (document PUT/GET) |
 | **Sentin8:Stat** | Business metrics aggregation and telemetry | hotel8 → Stat (event ingestion) |
-| **Sentin8:Sys** | Organization/environment lifecycle, service enablement | hotel8 → Sys (env-init events) |
+| **Sentin8:Sys** | Organization/environment lifecycle, service enablement, audit ingest | hotel8 → Sys (env-init events, audit API) |
 | **Bill8:Payments** | Card capture, payment settlement, ledger | hotel8 → Bill8 (payment processing) |
 | **Bill8:Ledger** | Balance management & financial postings | hotel8 → Bill8 (financial data) |
 | **Sentin8:Post** | Email transport (confirmation emails, receipts) | hotel8 → Sentin8:Post (email delivery) |
